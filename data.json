@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "fullName": "aa",
+      "balance": 100,
+      "typeAccount": "premium",
+      "isActive": true,
+      "id": 1
+    },
+    {
+      "fullName": "vv",
+      "balance": 345,
+      "typeAccount": "regular",
+      "isActive": true,
+      "id": 2
+    }
+  ]
+}
